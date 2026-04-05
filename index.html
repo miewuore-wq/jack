@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>jack - Official</title>
+<link href="https://fonts.googleapis.com/css2?family=Mitr:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+/* คุมโทนสีชมพูดำพาสเทลตามบรีฟ */
+--bg:#121212; /* พื้นหลังดำนุ่ม */
+--main:#fbc2eb; /* ชมพูพาสเทล */
+--dark:#333333; 
+--white:#1e1e1e; /* พื้นหลัง Section ดำเทา */
+--glow:rgba(251,194,235,0.2);
+--text-light:#fdeff9;
+}
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Mitr',sans-serif;}
+body{
+background:var(--bg);
+display:flex;
+justify-content:center;
+color: var(--text-light);
+}
+.container{
+max-width:500px;
+width:100%;
+padding:20px 15px 40px;
+}
+.section{
+background:var(--white);
+border-radius:20px;
+padding:25px 20px;
+margin-bottom:20px;
+box-shadow:0 8px 30px rgba(0,0,0,0.5);
+border: 1.5px solid var(--main);
+}
+h1,h2,h3{color:var(--main);}
+.center{text-align:center;}
+.logo{
+width:150px;height:150px;
+border-radius:50%;
+overflow:hidden;
+margin:0 auto 20px;
+box-shadow:0 0 20px var(--glow);
+border: 3px solid var(--main);
+}
+.logo img{width:100%;height:100%;object-fit:cover;}
+.badges{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:10px;
+margin-bottom:20px;
+}
+.badge{
+background:var(--main);
+padding:8px 16px;
+border-radius:25px;
+box-shadow:0 4px 10px rgba(0,0,0,0.2);
+font-size:13px;
+color:var(--dark);
+font-weight: 500;
+}
+.btn{
+display:block;
+text-align:center;
+padding:14px;
+border-radius:25px;
+text-decoration:none;
+margin-top:15px;
+font-weight:500;
+transition: 0.3s transform;
+}
+.btn:active{transform: scale(0.98);}
+.btn-outline{
+background:transparent;
+border:2px dashed var(--main);
+color:var(--main);
+}
+.btn-main{
+background:var(--main);
+color:var(--dark);
+}
+.step{
+display:flex;
+align-items:center;
+gap:12px;
+margin-bottom:12px;
+}
+.step-num{
+background:var(--main);
+color:var(--dark);
+width:26px;height:26px;
+border-radius:50%;
+display:flex;
+align-items:center;
+justify-content:center;
+font-size:13px;
+font-weight: bold;
+}
+.price-row{
+display:flex;
+justify-content:space-between;
+margin-bottom:10px;
+background:rgba(255,255,255,0.03);
+padding:10px 15px;
+border-radius:15px;
+border: 1px solid rgba(251,194,235,0.1);
+}
+.price-tag{
+background:var(--main);
+color:var(--dark);
+padding:3px 12px;
+border-radius:20px;
+font-size:14px;
+}
+.footer{
+text-align:center;
+margin-top:30px;
+}
+.socials{
+display:flex;
+gap:8px;
+justify-content:center;
+margin-top:15px;
+}
+.socials a{
+flex:1;
+max-width:100px;
+text-align:center;
+padding:8px;
+border-radius:25px;
+background:rgba(255,255,255,0.05);
+text-decoration:none;
+color:var(--main);
+font-size:13px;
+border:1px solid var(--main);
+}
+.small{font-size:12px;opacity:.6;margin-top:15px;}
+</style>
+</head>
+<body>
+<div class="container">
+<div class="section center" style="border:none;box-shadow:none;background:transparent;">
+<div class="logo">
+<img src="https://drive.google.com/thumbnail?id=1j7gniVtXFcl2dOPdUR2u2HUtLvtsD7mV&sz=w500" alt="jack">
+</div>
+<h1>jack</h1>
+<p style="color:var(--main);opacity:.9;margin:10px 0 20px;">
+Welcome To jack Store 🎀🥟
+</p>
+<div class="badges">
+<div class="badge">รับปั๊มฟอล</div>
+<div class="badge">รับปั๊มไลค์</div>
+<div class="badge">รับปั๊มวิว</div>
+</div>
+<a href="https://drive.google.com/drive/folders/1qiGRiphSVP4QjgCNh6eYbJcY_MHhB5UW" class="btn btn-outline">
+เช็คเรทราคา ✨
+</a>
+</div>
+
+<div class="section">
+<h2>📝 ขั้นตอนสั่งงาน</h2>
+<div class="step"><div class="step-num">1</div><div>แจ้งจำนวนที่สนใจ</div></div>
+<div class="step"><div class="step-num">2</div><div>โอนแล้วเเจ้งสลิป</div></div>
+<div class="step"><div class="step-num">3</div><div>แจ้งลิงก์งาน</div></div>
+<div class="step"><div class="step-num">4</div><div>รองานครบภายใน 24 ชั่วโมง 🎀🥟</div></div>
+<div class="step"><div class="step-num">5</div><div>งานครบ รีวิวได้เลยย</div></div>
+<a href="#" class="btn btn-main">เปิดรับงาน 24 ชั่วโมง</a>
+</div>
+
+<div class="section">
+<h2>💰 ราคางาน</h2>
+<div class="price-row"><span>ปั๊มฟอล</span><span class="price-tag">ราคาเริ่มต้น 14 ฿</span></div>
+<div class="price-row"><span>ปั๊มไลค์</span><span class="price-tag">ราคาเริ่มต้น 4 ฿</span></div>
+<div class="price-row"><span>ปั๊มวิว</span><span class="price-tag">ราคาเริ่มต้น 5 ฿</span></div>
+<a href="https://drive.google.com/drive/folders/1qiGRiphSVP4QjgCNh6eYbJcY_MHhB5UW" class="btn btn-main">เช็คราคาเพิ่มเติม</a>
+</div>
+
+<div class="footer">
+<p style="margin-bottom:10px; font-size:14px; color:var(--main);">สนใจสั่งซื้อ/สอบถามทักไลน์เท่านั้นนะคับ</p>
+<a href="https://www.facebook.com/share/18U37e9dVh/?mibextid=wwXIfr" class="btn btn-main">ติดต่อสอบถามคลิก 🎀</a>
+<div class="socials">
+<a href="https://www.facebook.com/share/18U37e9dVh/?mibextid=wwXIfr">Facebook</a>
+<a href="#">Instagram</a>
+<a href="#">LINE</a>
+</div>
+<p class="small">
+© 2026 jack
+</p>
+</div>
+
+</div>
+</body>
+</html>
